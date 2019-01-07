@@ -1,4 +1,4 @@
-Environment: AngularJs 1.7, Springboot 2.0
+Environment: AngularJs 1.7, Springboot 2.0> 
 Dependency: 
 In frontend side, angularjs-jwt v0.1.10 is required.
 npm install angularjs
